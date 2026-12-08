@@ -9,7 +9,7 @@ class Solution {
             int v3 = bmins*nums[i];
             bmaxs = Math.max(v1,Math.max(v2,v3));
             bmins = Math.min(v1,Math.min(v2,v3));
-            ans= Math.max(ans,Math.max(bmaxs,bmins));
+            ans= Math.max(ans,bmaxs);
 
         }
         return ans;
